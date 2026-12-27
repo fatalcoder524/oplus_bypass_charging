@@ -1,0 +1,7 @@
+id=oplus_bypass_charging
+name=Enable Oplus Bypass Charging
+version=v1.0.0
+versionCode=10000
+author=Bouteillepleine & fatalcoder524
+description=Enable Bypass Charging options in Settings and Game Assistant. Need compatible Kernel or oplus_chg.ko.
+updateJson=https://raw.githubusercontent.com/fatalcoder524/oplus_bypass_charging/refs/heads/manifest/update.json
